@@ -192,6 +192,17 @@
             Console.WriteLine($"String Index 3 (invalid) : {(safeStrList.GetAt(3) is null ? "null" : safeStrList.GetAt(3))}");
             Console.WriteLine();
             #endregion
+
+            #region Question 15
+            // Q15: What is covariance? Explain the 'out' keyword.
+
+            Console.WriteLine("=== Question 15: Covariance (out) ===");
+            IProducer<Dog> dogProducer = new DogProducer();
+            IProducer<Animal> animalProducer = dogProducer;
+            Animal producedAnimal = animalProducer.Produce();
+            Console.WriteLine($"Produced Animal: {producedAnimal.Name} ({producedAnimal.Speak()})");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
