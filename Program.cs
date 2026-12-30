@@ -256,6 +256,27 @@
             customList.PrintAll();
             Console.WriteLine();
             #endregion
+
+            #region Question 20
+            // Q20: Complete Exercise - Create a generic Cache<TKey, TValue> with Add, Get, Remove, Contains, and expiration support.
+
+            Console.WriteLine("=== Question 20: Generic Cache<TKey, TValue> ===");
+            Cache<string, string> cache = new Cache<string, string>();
+
+            cache.Add("user1", "Ahmed", 10);
+            cache.Add("tempToken", "XYZ123", 1);
+
+            Console.WriteLine($"Contains user1     : {cache.Contains("user1")}");
+            Console.WriteLine($"Get user1          : {cache.Get("user1")}");
+            Console.WriteLine($"Get tempToken      : {cache.Get("tempToken")}");
+
+            Thread.Sleep(1100);
+            Console.WriteLine($"Contains tempToken After Expiration : {cache.Contains("tempToken")}");
+            Console.WriteLine($"Get tempToken After Expiration      : {(cache.Get("tempToken") is null ? "null (Expired)" : cache.Get("tempToken"))}");
+
+            cache.Remove("user1");
+            Console.WriteLine($"Contains user1 After Remove         : {cache.Contains("user1")}");
+            #endregion
         }
     }
 }
