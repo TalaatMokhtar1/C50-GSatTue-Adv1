@@ -132,6 +132,21 @@
             Console.WriteLine($"Max Name (IComparable<string>): {Utility.FindMax(names)}");
             Console.WriteLine();
             #endregion
+
+            #region Question 11
+            // Q11: What is the base class constraint? Write an example.
+
+            Console.WriteLine("=== Question 11: Base Class Constraint ===");
+            AnimalShelter<Dog> dogShelter = new AnimalShelter<Dog>();
+            dogShelter.Add(new Dog("Rex"));
+            dogShelter.Add(new Dog("Max"));
+            dogShelter.MakeAllSpeak();
+
+            AnimalShelter<Cat> catShelter = new AnimalShelter<Cat>();
+            catShelter.Add(new Cat("Mshmsh"));
+            catShelter.MakeAllSpeak();
+            Console.WriteLine();
+            #endregion
         }
     }
 }
