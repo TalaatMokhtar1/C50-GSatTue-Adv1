@@ -123,6 +123,15 @@
             Console.WriteLine($"Created By Factory: {createdProduct}");
             Console.WriteLine();
             #endregion
+
+            #region Question 10
+            // Q10: What is the interface constraint? Write an example.
+
+            Console.WriteLine("=== Question 10: Interface Constraint ===");
+            string[] names = { "Ali", "Ziad", "Mona" };
+            Console.WriteLine($"Max Name (IComparable<string>): {Utility.FindMax(names)}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
