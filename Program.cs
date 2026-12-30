@@ -203,6 +203,16 @@
             Console.WriteLine($"Produced Animal: {producedAnimal.Name} ({producedAnimal.Speak()})");
             Console.WriteLine();
             #endregion
+
+            #region Question 16
+            // Q16: What is contravariance? Explain the 'in' keyword.
+
+            Console.WriteLine("=== Question 16: Contravariance (in) ===");
+            IConsumer<Animal> animalConsumer = new AnimalConsumer();
+            IConsumer<Dog> dogConsumer = animalConsumer;
+            dogConsumer.Consume(new Dog("Rex"));
+            Console.WriteLine();
+            #endregion
         }
     }
 }
