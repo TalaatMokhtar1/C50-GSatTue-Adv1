@@ -213,6 +213,19 @@
             dogConsumer.Consume(new Dog("Rex"));
             Console.WriteLine();
             #endregion
+
+            #region Question 17
+            // Q17: What is the difference between covariance and contravariance?
+
+            // 1- الكلمة المفتاحية: ال Covariance بتستخدم out، أما ال Contravariance بتستخدم in.
+            // 2- اتجاه التحويل:
+            //    - Covariance (out): من Derived (Child) إلى Base (Parent) -> زي IProducer<Dog> إلى IProducer<Animal>.
+            //    - Contravariance (in): من Base (Parent) إلى Derived (Child) -> زي IConsumer<Animal> إلى IConsumer<Dog>.
+            // 3- مكان استخدام T:
+            //    - Covariance (out): Return Type (مخرج / Producer) فقط.
+            //    - Contravariance (in): Input Parameter (مدخل / Consumer) فقط.
+            // 4- بدون out و in الوضع الافتراضي اسمه Invariance ومبيسمحش بالتحويل.
+            #endregion
         }
     }
 }
