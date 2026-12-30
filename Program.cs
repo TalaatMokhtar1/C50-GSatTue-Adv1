@@ -110,6 +110,19 @@
             Console.WriteLine($"Product Ref: {prodRef.Value}");
             Console.WriteLine();
             #endregion
+
+            #region Question 9
+            // Q9: What is the 'new()' constraint? Write an example.
+
+            Console.WriteLine("=== Question 9: new() Constraint ===");
+            Factory<Product> productFactory = new Factory<Product>();
+            Product createdProduct = productFactory.Create();
+            createdProduct.Id = 10;
+            createdProduct.Name = "Headphones";
+            createdProduct.Price = 800;
+            Console.WriteLine($"Created By Factory: {createdProduct}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
