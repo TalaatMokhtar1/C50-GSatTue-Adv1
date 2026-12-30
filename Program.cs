@@ -239,6 +239,23 @@
             Console.WriteLine($"Counter<string>.Count : {Counter<string>.Count}");
             Console.WriteLine();
             #endregion
+
+            #region Question 19
+            // Q19: How can you inherit from a generic class?
+
+            Console.WriteLine("=== Question 19: Generic Inheritance ===");
+            IntList intList = new IntList();
+            intList.Add(10);
+            intList.Add(20);
+            intList.Add(30);
+            Console.WriteLine($"IntList Count: {intList.Count}, Sum: {intList.Sum()}");
+
+            CustomList<string> customList = new CustomList<string>();
+            customList.Add("First");
+            customList.Add("Second");
+            customList.PrintAll();
+            Console.WriteLine();
+            #endregion
         }
     }
 }
