@@ -99,6 +99,17 @@
             Console.WriteLine($"Int Value: {intVal.Value}, Double Value: {doubleVal.Value}");
             Console.WriteLine();
             #endregion
+
+            #region Question 8
+            // Q8: What is the 'class' constraint? Write an example.
+
+            Console.WriteLine("=== Question 8: class Constraint ===");
+            ReferenceContainer<string> strRef = new ReferenceContainer<string>("Hello Generics");
+            ReferenceContainer<Product> prodRef = new ReferenceContainer<Product>(new Product(1, "Screen", 3000));
+            Console.WriteLine($"String Ref: {strRef.Value}");
+            Console.WriteLine($"Product Ref: {prodRef.Value}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
