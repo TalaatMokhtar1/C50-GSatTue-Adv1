@@ -31,6 +31,18 @@
             Console.WriteLine($"String Container [0]: {stringContainer.Get(0)}");
             Console.WriteLine();
             #endregion
+
+            #region Question 3
+            // Q3: What are multiple type parameters? Write Pair<TKey, TValue>.
+
+
+            Console.WriteLine("=== Question 3: Pair<TKey, TValue> ===");
+            Pair<int, string> pair1 = new Pair<int, string>(1, "One");
+            Pair<string, bool> pair2 = new Pair<string, bool>("IsActive", true);
+            Console.WriteLine($"Pair 1: {pair1}");
+            Console.WriteLine($"Pair 2: {pair2}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
