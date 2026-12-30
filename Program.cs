@@ -176,6 +176,22 @@
             Console.WriteLine($"default(string) : {(defaultStr is null ? "null" : defaultStr)}");
             Console.WriteLine();
             #endregion
+
+            #region Question 14
+            // Q14: Write a SafeList<T> that returns default when the index is invalid.
+
+            Console.WriteLine("=== Question 14: SafeList<T> ===");
+            SafeList<int> safeIntList = new SafeList<int>();
+            safeIntList.Add(10);
+            safeIntList.Add(20);
+            Console.WriteLine($"Index 0 : {safeIntList.GetAt(0)}");
+            Console.WriteLine($"Index 5 (invalid) : {safeIntList.GetAt(5)}");
+
+            SafeList<string> safeStrList = new SafeList<string>();
+            safeStrList.Add("C#");
+            Console.WriteLine($"String Index 3 (invalid) : {(safeStrList.GetAt(3) is null ? "null" : safeStrList.GetAt(3))}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
