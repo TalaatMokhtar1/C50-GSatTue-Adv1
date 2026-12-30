@@ -147,6 +147,19 @@
             catShelter.MakeAllSpeak();
             Console.WriteLine();
             #endregion
+
+            #region Question 12
+            // Q12: How do you apply multiple constraints? Write an example.
+
+            Console.WriteLine("=== Question 12: Multiple Constraints ===");
+            EntityFactory<Product> entityFactory = new EntityFactory<Product>();
+            Product p = entityFactory.Create();
+            p.Id = 99;
+            p.Name = "Tablet";
+            p.Price = 4500;
+            Console.WriteLine($"Entity Created: {p}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
