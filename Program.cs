@@ -58,6 +58,23 @@
             Console.WriteLine($"After String Swap: first = {first}, second = {second}");
             Console.WriteLine();
             #endregion
+
+            #region Question 5
+            // Q5: Write a generic method FindMax<T> that finds maximum value.
+
+            Console.WriteLine("=== Question 5: FindMax<T> ===");
+            int[] numbers = { 10, 45, 7, 99, 23 };
+            Console.WriteLine($"Max Number: {Utility.FindMax(numbers)}");
+
+            Product[] products =
+            {
+                new Product(1, "Laptop", 5000),
+                new Product(2, "Mouse", 100),
+                new Product(3, "Keyboard", 500)
+            };
+            Console.WriteLine($"Max Product: {Utility.FindMax(products)}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
