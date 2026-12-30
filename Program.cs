@@ -75,6 +75,20 @@
             Console.WriteLine($"Max Product: {Utility.FindMax(products)}");
             Console.WriteLine();
             #endregion
+
+            #region Question 6
+            // Q6: What is a generic interface? Write IRepository<T>.
+
+            Console.WriteLine("=== Question 6: IRepository<T> ===");
+            IRepository<Product> productRepo = new ProductRepository();
+            productRepo.Add(new Product(1, "Laptop", 5000));
+            productRepo.Add(new Product(2, "Mouse", 200));
+            Console.WriteLine($"Products Count: {productRepo.GetAll().Count}");
+            Console.WriteLine($"Product By Id 2: {productRepo.GetById(2)}");
+            productRepo.Delete(2);
+            Console.WriteLine($"Products Count After Delete: {productRepo.GetAll().Count}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
