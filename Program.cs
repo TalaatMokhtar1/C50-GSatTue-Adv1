@@ -89,6 +89,16 @@
             Console.WriteLine($"Products Count After Delete: {productRepo.GetAll().Count}");
             Console.WriteLine();
             #endregion
+
+            #region Question 7
+            // Q7: What is the 'struct' constraint? Write an example.
+
+            Console.WriteLine("=== Question 7: struct Constraint ===");
+            ValueContainer<int> intVal = new ValueContainer<int>(100);
+            ValueContainer<double> doubleVal = new ValueContainer<double>(15.5);
+            Console.WriteLine($"Int Value: {intVal.Value}, Double Value: {doubleVal.Value}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
