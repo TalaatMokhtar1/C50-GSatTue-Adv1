@@ -226,6 +226,19 @@
             //    - Contravariance (in): Input Parameter (مدخل / Consumer) فقط.
             // 4- بدون out و in الوضع الافتراضي اسمه Invariance ومبيسمحش بالتحويل.
             #endregion
+
+            #region Question 18
+            // Q18: How do static members work in generic types?
+
+            Console.WriteLine("=== Question 18: Static Members in Generic Types ===");
+            Counter<int>.Increment();
+            Counter<int>.Increment();
+            Counter<int>.Increment();
+            Counter<string>.Increment();
+            Console.WriteLine($"Counter<int>.Count    : {Counter<int>.Count}");
+            Console.WriteLine($"Counter<string>.Count : {Counter<string>.Count}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
