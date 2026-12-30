@@ -43,6 +43,21 @@
             Console.WriteLine($"Pair 2: {pair2}");
             Console.WriteLine();
             #endregion
+
+            #region Question 4
+            // Q4: What is a generic method? Write Swap<T> method.
+
+            Console.WriteLine("=== Question 4: Swap<T> ===");
+            int a = 5, b = 8;
+            Console.WriteLine($"Before Swap: a = {a}, b = {b}");
+            Utility.Swap(ref a, ref b);
+            Console.WriteLine($"After Swap : a = {a}, b = {b}");
+
+            string first = "Ahmed", second = "Omar";
+            Utility.Swap(ref first, ref second);
+            Console.WriteLine($"After String Swap: first = {first}, second = {second}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
