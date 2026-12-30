@@ -160,6 +160,22 @@
             Console.WriteLine($"Entity Created: {p}");
             Console.WriteLine();
             #endregion
+
+            #region Question 13
+            // Q13: What does the 'default' keyword do in generics?
+
+            // - كلمة default(T) بترجع القيمة الافتراضية المناسبة لنوع T لأننا مش عارفين وقت الكتابة هيبقى Value Type ولا Reference Type:
+            //   * لل Value Types الرقمية: 0
+            //   * لل bool: false
+            //   * لل Reference Types: null
+
+            Console.WriteLine("=== Question 13: default Keyword ===");
+            Console.WriteLine($"default(int)    : {default(int)}");
+            Console.WriteLine($"default(bool)   : {default(bool)}");
+            string? defaultStr = default(string);
+            Console.WriteLine($"default(string) : {(defaultStr is null ? "null" : defaultStr)}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
